@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos - MAXIABONOS</title>
+  <meta name="description" content="Explora todos nuestros fertilizantes: sales mineralizadas, fertilizantes orgánicos, foliares y biofertilizantes para tus cultivos.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/maxiabonos.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-flower2 me-2"></i>MAXIABONOS
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="productos.html">Productos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="sal-mineralizada.html">Sal Mineralizada</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html">Contacto</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-header text-white">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8" data-aos="fade-right">
+          <h1 class="display-4 fw-bold text-white mb-3">Nuestros Productos</h1>
+          <p class="lead text-white-50 mb-0">Todos nuestros fertilizantes en un solo lugar. Filtra por categoría para encontrar lo que necesitas.</p>
+        </div>
+        <div class="col-lg-4 d-flex align-items-center justify-content-lg-end mt-3 mt-lg-0" data-aos="fade-left">
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+              <li class="breadcrumb-item active">Productos</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5">
+    <div class="container py-4">
+      <div class="row mb-5">
+        <div class="col-12" data-aos="fade-up">
+          <div class="d-flex flex-wrap justify-content-center gap-2" id="filterButtons">
+            <button class="btn btn-primary rounded-pill px-4 py-2 fw-bold filter-btn active" data-filter="all">
+              Todos
+            </button>
+            <button class="btn btn-outline-primary rounded-pill px-4 py-2 filter-btn" data-filter="sales">
+              Sales Mineralizadas
+            </button>
+            <button class="btn btn-outline-primary rounded-pill px-4 py-2 filter-btn" data-filter="organicos">
+              Fertilizantes Orgánicos
+            </button>
+            <button class="btn btn-outline-primary rounded-pill px-4 py-2 filter-btn" data-filter="foliares">
+              Fertilizantes Foliares
+            </button>
+            <button class="btn btn-outline-primary rounded-pill px-4 py-2 filter-btn" data-filter="bio">
+              Biofertilizantes
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4" id="productGrid">
+
+        <div class="col-lg-4 col-md-6 product-item" data-category="sales">
+          <div class="card h-100" data-aos="fade-up">
+            <div class="position-relative">
+              <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&q=80" class="card-img-top" alt="Sal Mineralizada" style="height:200px;object-fit:cover;">
+              <span class="product-badge badge bg-secondary text-white rounded-pill">Más vendido</span>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="badge bg-primary text-white mb-2 align-self-start">Sales Mineralizadas</span>
+              <h4 class="card-title fw-bold">Sal Mineralizada 20 kg</h4>
+              <p class="card-text text-muted small flex-grow-1">Fertilizante mineral con macro y microelementos esenciales para todo tipo de cultivos.</p>
+              <button class="btn btn-outline-primary rounded-pill w-100 mt-3" data-bs-toggle="modal" data-bs-target="#modalSal">
+                <i class="bi bi-file-text me-2"></i>Ver Ficha Técnica
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 product-item" data-category="sales">
+          <div class="card h-100" data-aos="fade-up" data-aos-delay="50">
+            <div class="position-relative">
+              <img src="https://images.unsplash.com/photo-1585336261022-680e295ce3fe?w=600&q=80" class="card-img-top" alt="Sal Mineralizada con Magnesio" style="height:200px;object-fit:cover;">
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="badge bg-primary text-white mb-2 align-self-start">Sales Mineralizadas</span>
+              <h4 class="card-title fw-bold">Sal Mineralizada con Magnesio</h4>
+              <p class="card-text text-muted small flex-grow-1">Fórmula enriquecida con magnesio para mejorar la fotosíntesis y el verdor de tus cultivos.</p>
+              <button class="btn btn-outline-primary rounded-pill w-100 mt-3" data-bs-toggle="modal" data-bs-target="#modalSalMagnesio">
+                <i class="bi bi-file-text me-2"></i>Ver Ficha Técnica
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 product-item" data-category="organicos">
+          <div class="card h-100" data-aos="fade-up" data-aos-delay="100">
+            <div class="position-relative">
+              <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?w=600&q=80" class="card-img-top" alt="Humus de Lombriz" style="height:200px;object-fit:cover;">
+              <span class="product-badge badge bg-primary text-white rounded-pill">Orgánico</span>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="badge bg-primary text-white mb-2 align-self-start">Fertilizantes Orgánicos</span>
+              <h4 class="card-title fw-bold">Humus de Lombriz</h4>
+              <p class="card-text text-muted small flex-grow-1">Abono orgánico 100% natural que mejora la estructura del suelo y aporta nutrientes esenciales.</p>
+              <button class="btn btn-outline-primary rounded-pill w-100 mt-3" data-bs-toggle="modal" data-bs-target="#modalHumus">
+                <i class="bi bi-file-text me-2"></i>Ver Ficha Técnica
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 product-item" data-category="organicos">
+          <div class="card h-100" data-aos="fade-up" data-aos-delay="150">
+            <div class="position-relative">
+              <img src="https://images.unsplash.com/photo-1585515320310-259814833e62?w=600&q=80" class="card-img-top" alt="Abono Orgánico Líquido" style="height:200px;object-fit:cover;">
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="badge bg-primary text-white mb-2 align-self-start">Fertilizantes Orgánicos</span>
+              <h4 class="card-title fw-bold">Abono Orgánico Líquido</h4>
+              <p class="card-text text-muted small flex-grow-1">Fertilizante orgánico líquido de rápida absorción para aplicación foliar o al suelo.</p>
+              <button class="btn btn-outline-primary rounded-pill w-100 mt-3" data-bs-toggle="modal" data-bs-target="#modalAbono">
+                <i class="bi bi-file-text me-2"></i>Ver Ficha Técnica
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 product-item" data-category="foliares">
+          <div class="card h-100" data-aos="fade-up" data-aos-delay="200">
+            <div class="position-relative">
+              <img src="https://images.unsplash.com/photo-1471193945509-9ad0617afabf?w=600&q=80" class="card-img-top" alt="Aminoácidos Foliares" style="height:200px;object-fit:cover;">
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="badge bg-primary text-white mb-2 align-self-start">Fertilizantes Foliares</span>
+              <h4 class="card-title fw-bold">Aminoácidos Foliares</h4>
+              <p class="card-text text-muted small flex-grow-1">Estimulante foliar a base de aminoácidos para potenciar el metabolismo vegetal.</p>
+              <button class="btn btn-outline-primary rounded-pill w-100 mt-3" data-bs-toggle="modal" data-bs-target="#modalAmino">
+                <i class="bi bi-file-text me-2"></i>Ver Ficha Técnica
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 product-item" data-category="bio">
+          <div class="card h-100" data-aos="fade-up" data-aos-delay="250">
+            <div class="position-relative">
+              <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=600&q=80" class="card-img-top" alt="Micorrizas" style="height:200px;object-fit:cover;">
+              <span class="product-badge badge bg-secondary text-white rounded-pill">Nuevo</span>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="badge bg-primary text-white mb-2 align-self-start">Biofertilizantes</span>
+              <h4 class="card-title fw-bold">Micorrizas</h4>
+              <p class="card-text text-muted small flex-grow-1">Hongos benéficos que forman simbiosis con las raíces para mejorar la absorción de nutrientes.</p>
+              <button class="btn btn-outline-primary rounded-pill w-100 mt-3" data-bs-toggle="modal" data-bs-target="#modalMicorrizas">
+                <i class="bi bi-file-text me-2"></i>Ver Ficha Técnica
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="modal fade" id="modalSal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4">
+        <div class="modal-header bg-primary text-white border-0 rounded-top-4">
+          <h5 class="modal-title fw-bold"><i class="bi bi-file-earmark-text me-2"></i>Ficha Técnica</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-4">
+          <h4 class="fw-bold text-primary mb-3">Sal Mineralizada 20 kg</h4>
+          <table class="table table-bordered">
+            <tbody>
+              <tr><th class="bg-light" style="width:180px;">Tipo de producto</th><td>Fertilizante mineral granulado</td></tr>
+              <tr><th class="bg-light">Presentación</th><td>20 kg</td></tr>
+              <tr><th class="bg-light">Composición</th><td>Calcio 12%, Fósforo 8%, Zinc 5000 ppm, Magnesio 2000 ppm, Boro 500 ppm</td></tr>
+              <tr><th class="bg-light">Cultivos recomendados</th><td>Maíz, frijol, hortalizas, frutales, forrajes</td></tr>
+              <tr><th class="bg-light">Dosis recomendada</th><td>200-400 kg/ha según cultivo y análisis de suelo</td></tr>
+              <tr><th class="bg-light">Modo de aplicación</th><td>Directo al suelo, incorporar antes de la siembra</td></tr>
+              <tr><th class="bg-light">Almacenamiento</th><td>Lugar fresco y seco, protegido de la intemperie</td></tr>
+              <tr><th class="bg-light">Vida útil</th><td>24 meses a partir de su fecha de elaboración</td></tr>
+            </tbody>
+          </table>
+          <div class="d-flex justify-content-end mt-3">
+            <a href="contacto.html" class="btn btn-primary rounded-pill px-4">
+              <i class="bi bi-whatsapp me-2"></i>Solicitar Cotización
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalSalMagnesio" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4">
+        <div class="modal-header bg-primary text-white border-0 rounded-top-4">
+          <h5 class="modal-title fw-bold"><i class="bi bi-file-earmark-text me-2"></i>Ficha Técnica</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-4">
+          <h4 class="fw-bold text-primary mb-3">Sal Mineralizada con Magnesio</h4>
+          <table class="table table-bordered">
+            <tbody>
+              <tr><th class="bg-light" style="width:180px;">Tipo de producto</th><td>Fertilizante mineral granulado enriquecido</td></tr>
+              <tr><th class="bg-light">Presentación</th><td>20 kg y 40 kg</td></tr>
+              <tr><th class="bg-light">Composición</th><td>Calcio 10%, Fósforo 6%, Magnesio 5%, Zinc 3000 ppm, Boro 400 ppm</td></tr>
+              <tr><th class="bg-light">Cultivos recomendados</th><td>Hortalizas de hoja verde, espinaca, lechuga, brócoli, forrajes</td></tr>
+              <tr><th class="bg-light">Dosis recomendada</th><td>150-350 kg/ha según cultivo y análisis de suelo</td></tr>
+              <tr><th class="bg-light">Modo de aplicación</th><td>Directo al suelo, incorporar antes de la siembra</td></tr>
+              <tr><th class="bg-light">Almacenamiento</th><td>Lugar fresco y seco, protegido de la intemperie</td></tr>
+              <tr><th class="bg-light">Vida útil</th><td>24 meses a partir de su fecha de elaboración</td></tr>
+            </tbody>
+          </table>
+          <div class="d-flex justify-content-end mt-3">
+            <a href="contacto.html" class="btn btn-primary rounded-pill px-4">
+              <i class="bi bi-whatsapp me-2"></i>Solicitar Cotización
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalHumus" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4">
+        <div class="modal-header bg-primary text-white border-0 rounded-top-4">
+          <h5 class="modal-title fw-bold"><i class="bi bi-file-earmark-text me-2"></i>Ficha Técnica</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-4">
+          <h4 class="fw-bold text-primary mb-3">Humus de Lombriz</h4>
+          <table class="table table-bordered">
+            <tbody>
+              <tr><th class="bg-light" style="width:180px;">Tipo de producto</th><td>Abono orgánico sólido</td></tr>
+              <tr><th class="bg-light">Presentación</th><td>20 kg</td></tr>
+              <tr><th class="bg-light">Composición</th><td>Materia orgánica 45%, Nitrógeno 2%, Fósforo 1.5%, Potasio 1.8%, pH 6.8-7.2</td></tr>
+              <tr><th class="bg-light">Cultivos recomendados</th><td>Hortalizas, frutales, ornamentales, viveros</td></tr>
+              <tr><th class="bg-light">Dosis recomendada</th><td>2-4 ton/ha en cultivos extensivos, 200-500 g/planta en frutales</td></tr>
+              <tr><th class="bg-light">Modo de aplicación</th><td>Incorporar al suelo antes de la siembra o alrededor de la planta</td></tr>
+              <tr><th class="bg-light">Almacenamiento</th><td>Lugar fresco y seco, protegido del sol directo</td></tr>
+              <tr><th class="bg-light">Vida útil</th><td>12 meses a partir de su fecha de elaboración</td></tr>
+            </tbody>
+          </table>
+          <div class="d-flex justify-content-end mt-3">
+            <a href="contacto.html" class="btn btn-primary rounded-pill px-4">
+              <i class="bi bi-whatsapp me-2"></i>Solicitar Cotización
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalAbono" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4">
+        <div class="modal-header bg-primary text-white border-0 rounded-top-4">
+          <h5 class="modal-title fw-bold"><i class="bi bi-file-earmark-text me-2"></i>Ficha Técnica</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-4">
+          <h4 class="fw-bold text-primary mb-3">Abono Orgánico Líquido</h4>
+          <table class="table table-bordered">
+            <tbody>
+              <tr><th class="bg-light" style="width:180px;">Tipo de producto</th><td>Fertilizante orgánico líquido concentrado</td></tr>
+              <tr><th class="bg-light">Presentación</th><td>Garrafa de 20 litros</td></tr>
+              <tr><th class="bg-light">Composición</th><td>Nitrogeno 4%, Fósforo 2%, Potasio 3%, Ácidos húmicos 8%, Materia orgánica 25%</td></tr>
+              <tr><th class="bg-light">Cultivos recomendados</th><td>Hortalizas, frutales, cereales, pastizales</td></tr>
+              <tr><th class="bg-light">Dosis recomendada</th><td>5-10 L/ha en aplicación foliar, 10-20 L/ha en aplicación al suelo</td></tr>
+              <tr><th class="bg-light">Modo de aplicación</th><td>Foliar (diluido al 2-5%) o edáfico (diluido al 5-10%)</td></tr>
+              <tr><th class="bg-light">Almacenamiento</th><td>Lugar fresco, protegido de la luz solar directa</td></tr>
+              <tr><th class="bg-light">Vida útil</th><td>18 meses a partir de su fecha de elaboración</td></tr>
+            </tbody>
+          </table>
+          <div class="d-flex justify-content-end mt-3">
+            <a href="contacto.html" class="btn btn-primary rounded-pill px-4">
+              <i class="bi bi-whatsapp me-2"></i>Solicitar Cotización
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalAmino" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4">
+        <div class="modal-header bg-primary text-white border-0 rounded-top-4">
+          <h5 class="modal-title fw-bold"><i class="bi bi-file-earmark-text me-2"></i>Ficha Técnica</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-4">
+          <h4 class="fw-bold text-primary mb-3">Aminoácidos Foliares</h4>
+          <table class="table table-bordered">
+            <tbody>
+              <tr><th class="bg-light" style="width:180px;">Tipo de producto</th><td>Bioestimulante foliar líquido</td></tr>
+              <tr><th class="bg-light">Presentación</th><td>Garrafa de 5 y 20 litros</td></tr>
+              <tr><th class="bg-light">Composición</th><td>18 aminoácidos libres (30%), Nitrógeno 6%, Carbono orgánico 15%, pH 5.5-6.5</td></tr>
+              <tr><th class="bg-light">Cultivos recomendados</th><td>Todo tipo de cultivos: hortalizas, frutales, granos básicos</td></tr>
+              <tr><th class="bg-light">Dosis recomendada</th><td>1-2 L/ha en aplicación foliar, repetir cada 15-20 días</td></tr>
+              <tr><th class="bg-light">Modo de aplicación</th><td>Foliar, diluir al 0.5-1% en agua, aplicar en horas frescas</td></tr>
+              <tr><th class="bg-light">Almacenamiento</th><td>Lugar fresco, protegido de la luz solar directa</td></tr>
+              <tr><th class="bg-light">Vida útil</th><td>24 meses a partir de su fecha de elaboración</td></tr>
+            </tbody>
+          </table>
+          <div class="d-flex justify-content-end mt-3">
+            <a href="contacto.html" class="btn btn-primary rounded-pill px-4">
+              <i class="bi bi-whatsapp me-2"></i>Solicitar Cotización
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalMicorrizas" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4">
+        <div class="modal-header bg-primary text-white border-0 rounded-top-4">
+          <h5 class="modal-title fw-bold"><i class="bi bi-file-earmark-text me-2"></i>Ficha Técnica</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-4">
+          <h4 class="fw-bold text-primary mb-3">Micorrizas</h4>
+          <table class="table table-bordered">
+            <tbody>
+              <tr><th class="bg-light" style="width:180px;">Tipo de producto</th><td>Inoculante biológico a base de hongos micorrícicos</td></tr>
+              <tr><th class="bg-light">Presentación</th><td>1 kg y 5 kg</td></tr>
+              <tr><th class="bg-light">Composición</th><td>Glomus spp. (200 esporas/g), vehículo orgánico estéril</td></tr>
+              <tr><th class="bg-light">Cultivos recomendados</th><td>Hortalizas, frutales, ornamentales, forestales</td></tr>
+              <tr><th class="bg-light">Dosis recomendada</th><td>5-10 g/planta en trasplante, 2-4 kg/ha en cultivos extensivos</td></tr>
+              <tr><th class="bg-light">Modo de aplicación</th><td>Aplicar directamente a la raíz o al hoyo de siembra, cubrir con tierra</td></tr>
+              <tr><th class="bg-light">Almacenamiento</th><td>Lugar fresco (4-8°C), protegido de la luz y la humedad</td></tr>
+              <tr><th class="bg-light">Vida útil</th><td>6 meses en refrigeración, 3 meses a temperatura ambiente</td></tr>
+            </tbody>
+          </table>
+          <div class="d-flex justify-content-end mt-3">
+            <a href="contacto.html" class="btn btn-primary rounded-pill px-4">
+              <i class="bi bi-whatsapp me-2"></i>Solicitar Cotización
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="cta-section text-white py-5">
+    <div class="container py-5 text-center">
+      <div class="row justify-content-center">
+        <div class="col-lg-8" data-aos="fade-up">
+          <h2 class="display-5 fw-bold text-white mb-3">¿No encuentras lo que buscas?</h2>
+          <p class="lead text-white-50 mb-4">Contáctanos y te asesoraremos para encontrar el fertilizante ideal para tus cultivos.</p>
+          <a href="contacto.html" class="btn btn-light btn-lg px-5 py-3 fw-bold rounded-pill text-primary">
+            <i class="bi bi-headset me-2"></i>Solicitar Asesoría
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-white pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h4 class="fw-bold mb-3"><i class="bi bi-flower2 me-2 text-secondary"></i>MAXIABONOS</h4>
+          <p class="text-white-50">Tu mejor opción en fertilizantes. Productos de alta calidad para el desarrollo óptimo de tus cultivos.</p>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-whatsapp"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-4">
+          <h5 class="fw-bold mb-3">Enlaces</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index.html">Inicio</a></li>
+            <li class="mb-2"><a href="productos.html">Productos</a></li>
+            <li class="mb-2"><a href="sal-mineralizada.html">Sal Mineralizada</a></li>
+            <li class="mb-2"><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-4">
+          <h5 class="fw-bold mb-3">Contacto</h5>
+          <ul class="list-unstyled text-white-50">
+            <li class="mb-2"><i class="bi bi-telephone me-2 text-secondary"></i>+57 605 123 4567</li>
+            <li class="mb-2"><i class="bi bi-envelope me-2 text-secondary"></i>info@maxiabonos.com</li>
+            <li class="mb-2"><i class="bi bi-geo-alt me-2 text-secondary"></i>Barranquilla, Colombia</li>
+            <li><i class="bi bi-clock me-2 text-secondary"></i>Lun-Vie: 8:00 - 18:00</li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-4">
+          <h5 class="fw-bold mb-3">Horarios</h5>
+          <ul class="list-unstyled text-white-50">
+            <li class="mb-2 d-flex justify-content-between"><span>Lunes a Viernes</span><span>8:00 - 18:00</span></li>
+            <li class="mb-2 d-flex justify-content-between"><span>Sábado</span><span>8:00 - 14:00</span></li>
+            <li class="d-flex justify-content-between"><span>Domingo</span><span class="text-secondary">Cerrado</span></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-white-10 my-4" style="border-color: rgba(255,255,255,0.1);">
+      <div class="row">
+        <div class="col text-center">
+          <p class="text-white-50 mb-0">&copy; 2026 MAXIABONOS. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/576051234567?text=Hola%20MAXIABONOS" target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+    <span class="tooltip-text">Escríbenos</span>
+  </a>
+  <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/maxiabonos.js"></script>
+</body>
+</html>

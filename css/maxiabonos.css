@@ -161,6 +161,21 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 1.8rem;
   letter-spacing: -0.03em;
   color: var(--color-white) !important;
+  display: inline-flex;
+  align-items: center;
+}
+
+.navbar-logo {
+  height: 90px;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+  filter: brightness(0) invert(1);
+
+}
+
+.navbar-brand:hover .navbar-logo {
+  transform: scale(1.05);
 }
 
 .navbar-brand i {
@@ -789,3 +804,13 @@ footer a:hover {
     font-size: 2.2rem;
   }
 }
+
+@media (max-width: 576px) {
+  .navbar-brand {
+    font-size: 1.4rem;
+  }
+  .navbar-logo {
+    height: 54px;
+  }
+}
+
